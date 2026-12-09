@@ -20,7 +20,7 @@
 /* =========================================================
    PUBLICATIONS PAGE
    Keep profile section inside left grid column
-   Desktop layout: 6 + 6 + 6 + 3
+   Desktop layout: 6 + 6 + 6 + 6
    ========================================================= */
 
 .publication-profile-cell { width:100%; min-width:0; }
@@ -49,7 +49,7 @@
 
 /* =========================================================
    RESEARCH PAGE
-   Desktop layout: 11 + 10
+   Desktop layout: 12 + 12
    ========================================================= */
 
 .research-page .scholarly-profiles { width:100%; max-width:100%; margin:1rem 0 0; }
@@ -75,7 +75,7 @@
 
 @media (max-width:650px) {
   .scholarly-profile-icons,
-  .research-page .scholarly-profile-icons { grid-template-columns:repeat(5,42px); column-gap:.4rem; row-gap:.36rem; }
+  .research-page .scholarly-profile-icons { grid-template-columns:repeat(4,42px); column-gap:.4rem; row-gap:.36rem; }
 
   .scholarly-profile-logo { width:42px; height:42px; }
 }
