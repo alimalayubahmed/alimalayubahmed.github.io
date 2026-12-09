@@ -103,7 +103,7 @@
 
 /* =========================================================
    PROFILE LOGO GRID
-   Desktop layout: 11 + 10
+   Desktop layout: 12 + 12
    ========================================================= */
 
 .contact-profile-icons { display:grid; grid-template-columns:repeat(12,44px); justify-content:start; align-items:center; column-gap:.62rem; row-gap:.38rem; }
@@ -138,7 +138,7 @@
 }
 
 @media (max-width:650px) {
-  .contact-profile-icons { grid-template-columns:repeat(5,42px); column-gap:.4rem; row-gap:.36rem; }
+  .contact-profile-icons { grid-template-columns:repeat(4,42px); column-gap:.4rem; row-gap:.36rem; }
   .profile-logo { width:42px; height:42px; }
 }
 
