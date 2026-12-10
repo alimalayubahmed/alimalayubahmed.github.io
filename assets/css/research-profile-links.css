@@ -97,11 +97,11 @@
 .profile-logo-fallback[aria-label='ScholarGPS']::after { content:'SG'; }
 .profile-logo-fallback[aria-label='Bohrium']::after { content:'Bh'; }
 
-/* 26 profiles: balanced desktop rows */
+/* 28 profiles: balanced desktop rows */
 @media (min-width:1001px) {
-  .research-page .scholarly-profile-icons { grid-template-columns:repeat(13,minmax(0,44px)); column-gap:.35rem; }
+  .research-page .scholarly-profile-icons { grid-template-columns:repeat(14,minmax(0,44px)); column-gap:.35rem; }
   .research-page .scholarly-profile-logo { width:100%; height:auto; aspect-ratio:1; box-sizing:border-box; }
   .publication-profile-cell .scholarly-profile-icons { grid-template-columns:repeat(7,minmax(0,44px)); column-gap:.3rem; }
   .publication-profile-cell .scholarly-profile-logo { width:100%; height:auto; aspect-ratio:1; box-sizing:border-box; }
-  .publication-profile-cell .scholarly-profile-logo:nth-child(21) { grid-column:1; }
+
 }
