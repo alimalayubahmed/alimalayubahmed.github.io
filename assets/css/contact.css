@@ -165,8 +165,8 @@
 .profile-logo-fallback[aria-label='ScholarGPS']::after { content:'SG'; }
 .profile-logo-fallback[aria-label='Bohrium']::after { content:'Bh'; }
 
-/* 26 profiles: two balanced desktop rows */
+/* 28 profiles: two balanced desktop rows */
 @media (min-width:1001px) {
-  .contact-profile-icons { grid-template-columns:repeat(13,minmax(0,44px)); column-gap:.35rem; }
+  .contact-profile-icons { grid-template-columns:repeat(14,minmax(0,44px)); column-gap:.35rem; }
   .contact-profile-icons .profile-logo { width:100%; height:auto; aspect-ratio:1; }
 }
