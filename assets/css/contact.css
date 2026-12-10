@@ -164,3 +164,9 @@
 .profile-logo-fallback { display:grid; place-items:center; font-size:.65rem; font-weight:700; color:#243d53; }
 .profile-logo-fallback[aria-label='ScholarGPS']::after { content:'SG'; }
 .profile-logo-fallback[aria-label='Bohrium']::after { content:'Bh'; }
+
+/* 26 profiles: two balanced desktop rows */
+@media (min-width:1001px) {
+  .contact-profile-icons { grid-template-columns:repeat(13,minmax(0,44px)); column-gap:.35rem; }
+  .contact-profile-icons .profile-logo { width:100%; height:auto; aspect-ratio:1; }
+}
