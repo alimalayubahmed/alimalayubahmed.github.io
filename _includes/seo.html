@@ -93,7 +93,12 @@
       "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
       "name" : "{{ site.social.name | default: site.name }}",
       "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "sameAs" : {{ site.social.links | jsonify }},
+      "subjectOf" : {
+        "@type" : "WebPage",
+        "name" : "Alim Al Ayub Ahmed | Academic Wiki",
+        "url" : "https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki"
+      }
     }
   </script>
 {% endif %}
