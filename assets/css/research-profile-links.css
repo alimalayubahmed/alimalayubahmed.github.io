@@ -62,7 +62,7 @@
    ========================================================= */
 
 @media (max-width:1000px) {
-  .research-page .scholarly-profile-icons { grid-template-columns:repeat(8,44px); }
+  .research-page .scholarly-profile-icons { grid-template-columns:repeat(6,44px); }
 }
 
 @media (max-width:820px) {
@@ -75,7 +75,7 @@
 
 @media (max-width:650px) {
   .scholarly-profile-icons,
-  .research-page .scholarly-profile-icons { grid-template-columns:repeat(4,42px); column-gap:.4rem; row-gap:.36rem; }
+  .research-page .scholarly-profile-icons { grid-template-columns:repeat(5,minmax(0,42px)); column-gap:.4rem; row-gap:.36rem; }
 
   .scholarly-profile-logo { width:42px; height:42px; }
 }
@@ -84,7 +84,7 @@
   .scholarly-profiles { padding:.72rem .75rem; }
 
   .scholarly-profile-icons,
-  .research-page .scholarly-profile-icons { grid-template-columns:repeat(4,40px); column-gap:.35rem; row-gap:.34rem; }
+  .research-page .scholarly-profile-icons { grid-template-columns:repeat(3,40px); column-gap:.35rem; row-gap:.34rem; }
 
   .scholarly-profile-logo { width:40px; height:40px; }
 }
@@ -97,11 +97,11 @@
 .profile-logo-fallback[aria-label='ScholarGPS']::after { content:'SG'; }
 .profile-logo-fallback[aria-label='Bohrium']::after { content:'Bh'; }
 
-/* 28 profiles: balanced desktop rows */
+/* 30 profiles: balanced desktop rows */
 @media (min-width:1001px) {
-  .research-page .scholarly-profile-icons { grid-template-columns:repeat(14,minmax(0,44px)); column-gap:.35rem; }
+  .research-page .scholarly-profile-icons { grid-template-columns:repeat(15,minmax(0,44px)); column-gap:.35rem; }
   .research-page .scholarly-profile-logo { width:100%; height:auto; aspect-ratio:1; box-sizing:border-box; }
-  .publication-profile-cell .scholarly-profile-icons { grid-template-columns:repeat(7,minmax(0,44px)); column-gap:.3rem; }
+  .publication-profile-cell .scholarly-profile-icons { grid-template-columns:repeat(6,minmax(0,44px)); column-gap:.3rem; }
   .publication-profile-cell .scholarly-profile-logo { width:100%; height:auto; aspect-ratio:1; box-sizing:border-box; }
 
 }
